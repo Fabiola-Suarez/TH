@@ -34,3 +34,9 @@ El cientifico que invetigue fue: Carl Petri
 ## TP 5 - Maquinas de Turing Universal
 
 -Acceso a [Maquina de Turing Universal](https://github.com/Fabiola-Suarez/TH/blob/main/TP_5/mtu.ipynb).
+
+---
+
+## TP 6 - Problema de correspondencia de Post
+
+-Acceso a [Problema de Post](https://github.com/Fabiola-Suarez/TH/blob/main/TP_6/problema_post.md).
