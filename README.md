@@ -45,4 +45,4 @@ El cientifico que invetigue fue: Carl Petri
 
 ## TP 7 - Complejidad espacial y temporal
 
--Acceso a [Máquinas de Turing y análisis de complejidad](https://github.com/Fabiola-Suarez/TH/blob/main/TP_7/complejidad.md).
+-Acceso a [Complejidad espacial y temporal](https://github.com/Fabiola-Suarez/TH/blob/main/TP_7/complejidad.md).
