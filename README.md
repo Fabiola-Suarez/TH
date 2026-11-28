@@ -40,3 +40,9 @@ El cientifico que invetigue fue: Carl Petri
 ## TP 6 - Problema de correspondencia de Post
 
 -Acceso a [Problema de Post](https://github.com/Fabiola-Suarez/TH/blob/main/TP_6/problema_post.md).
+
+---
+
+## TP 7 - Complejidad espacial y temporal
+
+-Acceso a [Máquinas de Turing y análisis de complejidad](https://github.com/Fabiola-Suarez/TH/blob/main/TP_7/complejidad.md).

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<structure><type>turing</type><automaton>
+  <state id="0" name="elegir"><x>90</x><y>260</y>
+    <initial/>
+  </state>
+  <state id="1" name="hasta_c_a"><x>260</x><y>90</y>
+  </state>
+  <state id="2" name="hasta_c_b"><x>260</x><y>420</y>
+  </state>
+  <state id="3" name="al_final_a"><x>450</x><y>90</y>
+  </state>
+  <state id="4" name="al_final_b"><x>450</x><y>420</y>
+  </state>
+  <state id="5" name="comparar_a"><x>630</x><y>90</y>
+  </state>
+  <state id="6" name="comparar_b"><x>630</x><y>420</y>
+  </state>
+  <state id="7" name="volver"><x>810</x><y>260</y>
+  </state>
+  <state id="8" name="verificar"><x>280</x><y>260</y>
+  </state>
+  <state id="9" name="aceptar"><x>470</x><y>260</y>
+    <final/>
+  </state>
+  <transition><from>0</from><to>0</to><read>X</read><write>X</write><move>R</move></transition>
+  <transition><from>0</from><to>1</to><read>a</read><write>X</write><move>R</move></transition>
+  <transition><from>0</from><to>2</to><read>b</read><write>X</write><move>R</move></transition>
+  <transition><from>0</from><to>8</to><read>c</read><write>c</write><move>R</move></transition>
+  <transition><from>1</from><to>1</to><read>a</read><write>a</write><move>R</move></transition>
+  <transition><from>1</from><to>1</to><read>b</read><write>b</write><move>R</move></transition>
+  <transition><from>1</from><to>3</to><read>c</read><write>c</write><move>R</move></transition>
+  <transition><from>2</from><to>2</to><read>a</read><write>a</write><move>R</move></transition>
+  <transition><from>2</from><to>2</to><read>b</read><write>b</write><move>R</move></transition>
+  <transition><from>2</from><to>4</to><read>c</read><write>c</write><move>R</move></transition>
+  <transition><from>3</from><to>3</to><read>a</read><write>a</write><move>R</move></transition>
+  <transition><from>3</from><to>3</to><read>b</read><write>b</write><move>R</move></transition>
+  <transition><from>3</from><to>3</to><read>X</read><write>X</write><move>R</move></transition>
+  <transition><from>3</from><to>5</to><read></read><write></write><move>L</move></transition>
+  <transition><from>4</from><to>4</to><read>a</read><write>a</write><move>R</move></transition>
+  <transition><from>4</from><to>4</to><read>b</read><write>b</write><move>R</move></transition>
+  <transition><from>4</from><to>4</to><read>X</read><write>X</write><move>R</move></transition>
+  <transition><from>4</from><to>6</to><read></read><write></write><move>L</move></transition>
+  <transition><from>5</from><to>5</to><read>X</read><write>X</write><move>L</move></transition>
+  <transition><from>5</from><to>7</to><read>a</read><write>X</write><move>L</move></transition>
+  <transition><from>6</from><to>6</to><read>X</read><write>X</write><move>L</move></transition>
+  <transition><from>6</from><to>7</to><read>b</read><write>X</write><move>L</move></transition>
+  <transition><from>7</from><to>7</to><read>a</read><write>a</write><move>L</move></transition>
+  <transition><from>7</from><to>7</to><read>b</read><write>b</write><move>L</move></transition>
+  <transition><from>7</from><to>7</to><read>c</read><write>c</write><move>L</move></transition>
+  <transition><from>7</from><to>7</to><read>X</read><write>X</write><move>L</move></transition>
+  <transition><from>7</from><to>0</to><read></read><write></write><move>R</move></transition>
+  <transition><from>8</from><to>8</to><read>X</read><write>X</write><move>R</move></transition>
+  <transition><from>8</from><to>9</to><read></read><write></write><move>L</move></transition>
+</automaton></structure>

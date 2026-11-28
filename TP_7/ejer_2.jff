@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<structure><type>turing</type><automaton>
+  <state id="0" name="leer_a"><x>95</x><y>140</y>
+    <initial/>
+  </state>
+  <state id="1" name="leer_b"><x>270</x><y>140</y>
+  </state>
+  <state id="2" name="agregar_b"><x>275</x><y>330</y>
+  </state>
+  <state id="3" name="volver"><x>455</x><y>330</y>
+  </state>
+  <state id="4" name="fin"><x>630</x><y>330</y>
+    <final/>
+  </state>
+  <transition><from>0</from><to>1</to><read>a</read><write>a</write><move>R</move></transition>
+  <transition><from>1</from><to>0</to><read>b</read><write>b</write><move>R</move></transition>
+  <transition><from>0</from><to>2</to><read></read><write>a</write><move>R</move></transition>
+  <transition><from>2</from><to>3</to><read></read><write>b</write><move>L</move></transition>
+  <transition><from>3</from><to>3</to><read>a</read><write>a</write><move>L</move></transition>
+  <transition><from>3</from><to>3</to><read>b</read><write>b</write><move>L</move></transition>
+  <transition><from>3</from><to>4</to><read></read><write></write><move>R</move></transition>
+</automaton></structure>
